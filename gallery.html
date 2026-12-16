@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vantix — Muhammad Zahid's personal developer portfolio.">
+    <title>Projects | Vantix</title>
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/theme.js"></script>
+    <script src="js/app.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="top">
+        <div class="container navbar">
+            <a class="brand" href="index.html">
+                <img src="images/logo.png" width="34" height="34" alt="">
+                <span>Vantix</span>
+            </a>
+            <nav id="navigation" class="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html" class="active" aria-current="page">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <button class="theme-button" id="theme-toggle" type="button" aria-label="Switch to light theme">Light mode</button>
+                <button class="menu-button" id="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-heading container">
+            <h1>My projects</h1>
+            <p>Explore some of the websites and applications I've worked on.</p>
+        </section>
+
+        <section class="container gallery-section">
+            <div class="gallery-controls">
+                <div class="control-group">
+                    <label for="project-search">Search projects</label>
+                    <input type="search" id="project-search" placeholder="Search by project name">
+                </div>
+                <div class="control-group">
+                    <label for="category-filter">Category</label>
+                    <select id="category-filter">
+                        <option value="all">All categories</option>
+                    </select>
+                </div>
+            </div>
+            <p class="results-text" id="project-count" role="status"></p>
+            <div id="project-list" class="project-grid" aria-live="polite">
+                <p class="message">Loading projects...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="current-year">2026</span> Vantix. All rights reserved.</p>
+            <nav id="navigation" class="navigation" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html" class="active" aria-current="page">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <p>Turning ideas into digital experiences..</p>
+        </div>
+    </footer>
+    <button id="back-top" class="back-top" type="button" aria-label="Back to top" hidden>↑</button>
+</body>
+</html>
