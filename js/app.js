@@ -1,4 +1,3 @@
-// 1. Mobile navigation
 const menuButton = document.getElementById("menu-toggle");
 const navigation = document.getElementById("navigation");
 
@@ -42,7 +41,7 @@ const themeButton = document.getElementById("theme-toggle");
 
 function updateThemeButton() {
     const isDark = document.documentElement.dataset.theme === "dark";
-    themeButton.textContent = isDark ? "Light mode" : "Dark mode";
+    themeButton.textContent = isDark ? "Light" : "Dark";
     themeButton.setAttribute("aria-label", isDark ? "Switch to light theme" : "Switch to dark theme");
 }
 
