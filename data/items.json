@@ -1,0 +1,85 @@
+[
+    {
+        "name": "CommerceIQ",
+        "category": "Full Stack",
+        "description": "A business management web application for handling suppliers, products and store operations.",
+        "technologies": [
+            "JavaScript",
+            "Node.js",
+            "PostgreSQL"
+        ],
+        "featured": true,
+        "image": "images/projects/commerceiq.jpg",
+        "url": "",
+        "imageAlt": "CommerceIQ project product catalog screenshot"
+    },
+    {
+        "name": "TechFix",
+        "category": "Web Development",
+        "description": "A university website project for a technology repair service, with information about repairs and contact options.",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "Bootstrap"
+        ],
+        "featured": true,
+        "image": "images/projects/techfix.jpg",
+        "url": "",
+        "imageAlt": "Technology repair workshop images used for TechFix"
+    },
+    {
+        "name": "StoreFriction",
+        "category": "Web Development",
+        "description": "An e-commerce website audit tool focused on identifying areas where a store can improve the shopping experience.",
+        "technologies": [
+            "Web Development",
+            "E-commerce"
+        ],
+        "featured": true,
+        "image": "images/projects/storefriction.jpg",
+        "url": "",
+        "imageAlt": "Illustration of a chart and magnifying glass for StoreFriction"
+    },
+    {
+        "name": "Academic & Scholarship System",
+        "category": "Coursework",
+        "description": "A JavaScript lab project for managing student academic information and scholarship-related records.",
+        "technologies": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+        ],
+        "featured": false,
+        "image": "images/projects/academic.jpg",
+        "url": "",
+        "imageAlt": "Illustration of student records for the academic project"
+    },
+    {
+        "name": "Vehicle Rental API",
+        "category": "Full Stack",
+        "description": "A coursework API for vehicles and bookings, using a database and checks to prevent overlapping reservations.",
+        "technologies": [
+            "NestJS",
+            "TypeORM",
+            "PostgreSQL"
+        ],
+        "featured": false,
+        "image": "images/projects/vehicle-rental.jpg",
+        "url": "",
+        "imageAlt": "Illustration of a car with code brackets for the vehicle rental API"
+    },
+    {
+        "name": "SupportPilot",
+        "category": "Web Development",
+        "description": "A Shopify app project exploring customer support, frequently asked questions and product recommendations.",
+        "technologies": [
+            "Shopify",
+            "React",
+            "Prisma"
+        ],
+        "featured": false,
+        "image": "images/projects/supportpilot.jpg",
+        "url": "",
+        "imageAlt": "SupportPilot promotional banner showing its customer support theme"
+    }
+]
