@@ -5,13 +5,14 @@
         "description": "A banking management system that allows users to create accounts, deposit and withdraw money, transfer funds, view transaction history, and manage savings.",
         "technologies": [
             "JavaScript",
-            "Node.js",
-            "PostgreSQL"
+            "C++",
+            "html",
+            "CSS"
         ],
         "featured": true,
         "image":"images/projects/Smart bank.jpg",
         "url": "",
-        "imageAlt": "CommerceIQ project product catalog screenshot"
+        "imageAlt": "Modern banking dashboard"
     },
     {
         "name": "TechFix",
@@ -28,17 +29,17 @@
         "imageAlt": "Technology repair workshop images used for TechFix"
     },
     {
-        "name": "StoreFriction",
-        "category": "Web Development",
-        "description": "An e-commerce website audit tool focused on identifying areas where a store can improve the shopping experience.",
+        "name": "E-Commerce Clothing Store",
+        "category": "E-Commerce",
+        "description": "A modern online clothing store where customers can explore fashion collections, view product details, browse categories, and add their favorite products to the shopping cart.",
         "technologies": [
             "Web Development",
             "E-commerce"
         ],
         "featured": true,
-        "image": "images/projects/storefriction.jpg",
+        "image": "images/projects/E-commerce clothing store.jpg",
         "url": "",
-        "imageAlt": "Illustration of a chart and magnifying glass for StoreFriction"
+        "imageAlt": "Premium clothing e-commerce website"
     },
     {
         "name": "Academic & Scholarship System",
