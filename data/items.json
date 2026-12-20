@@ -1,15 +1,15 @@
 [
     {
-        "name": "CommerceIQ",
-        "category": "Full Stack",
-        "description": "A business management web application for handling suppliers, products and store operations.",
+        "name": "Banking Management System",
+        "category": "C++ Application",
+        "description": "A banking management system that allows users to create accounts, deposit and withdraw money, transfer funds, view transaction history, and manage savings.",
         "technologies": [
             "JavaScript",
             "Node.js",
             "PostgreSQL"
         ],
         "featured": true,
-        "image": "images/projects/commerceiq.jpg",
+        "image":"images/projects/Smart bank.jpg",
         "url": "",
         "imageAlt": "CommerceIQ project product catalog screenshot"
     },
