@@ -42,18 +42,19 @@
         "imageAlt": "Premium clothing e-commerce website"
     },
     {
-        "name": "Academic & Scholarship System",
-        "category": "Coursework",
-        "description": "A JavaScript lab project for managing student academic information and scholarship-related records.",
+        "name": "Student Management System",
+        "category": "C++ Application",
+        "description": "A student management system designed to organize academic information, manage student records, calculate grades, and search student details efficiently.",
         "technologies": [
             "HTML",
             "CSS",
-            "JavaScript"
+            "JavaScript",
+            "c++"
         ],
         "featured": false,
-        "image": "images/projects/academic.jpg",
+        "image": "images/projects/Student management system.jpg",
         "url": "",
-        "imageAlt": "Illustration of student records for the academic project"
+        "imageAlt": "Student management dashboard"
     },
     {
         "name": "Vehicle Rental API",
