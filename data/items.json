@@ -83,5 +83,19 @@
         "image": "images/projects/Task management system.jpg",
         "url": "",
         "imageAlt": "SupportPilot promotional banner showing its customer support theme"
+    },
+    {
+        "name": "SupportPilot",
+        "category": "Web Development",
+        "description": "A Shopify app project exploring customer support, frequently asked questions and product recommendations.",
+        "technologies": [
+            "Shopify",
+            "React",
+            "Prisma"
+        ],
+        "featured": false,
+        "image": "images/projects/Resturant Ordering Website.jpg",
+        "url": "",
+        "imageAlt": "SupportPilot promotional banner showing its customer support theme"
     }
 ]
