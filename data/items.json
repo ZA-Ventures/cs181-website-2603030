@@ -57,18 +57,18 @@
         "imageAlt": "Student management dashboard"
     },
     {
-        "name": "Vehicle Rental API",
-        "category": "Full Stack",
-        "description": "A coursework API for vehicles and bookings, using a database and checks to prevent overlapping reservations.",
+        "name": "Weatherly",
+        "category": "API Integration",
+        "description": "A responsive weather application that provides real-time weather updates, temperature, humidity, wind speed, and forecasts for different locations.",
         "technologies": [
-            "NestJS",
-            "TypeORM",
-            "PostgreSQL"
+            "html",
+            "CSS",
+            "JavaScript"
         ],
         "featured": false,
         "image": "images/projects/Weather Forecast.jpg",
         "url": "",
-        "imageAlt": "Illustration of a car with code brackets for the vehicle rental API"
+        "imageAlt": "Weather forecast dashboard"
     },
     {
         "name": "SupportPilot",
