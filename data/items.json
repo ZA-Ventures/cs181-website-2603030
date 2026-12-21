@@ -71,18 +71,19 @@
         "imageAlt": "Weather forecast dashboard"
     },
     {
-        "name": "SupportPilot",
-        "category": "Web Development",
-        "description": "A Shopify app project exploring customer support, frequently asked questions and product recommendations.",
+        "name": "FinTrack",
+        "category": "Finance",
+        "description": "A personal finance application that helps users track daily expenses, record income, organize transactions, manage budgets, and analyze monthly spending.",
         "technologies": [
-            "Shopify",
-            "React",
-            "Prisma"
+            "C++",
+            "html",
+            "CSS",
+            "JavaScript"
         ],
         "featured": false,
         "image": "images/projects/Task management system.jpg",
         "url": "",
-        "imageAlt": "SupportPilot promotional banner showing its customer support theme"
+        "imageAlt": "Personal finance dashboard showing expense charts"
     },
     {
         "name": "SupportPilot",
