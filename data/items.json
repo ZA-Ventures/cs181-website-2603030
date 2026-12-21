@@ -86,17 +86,18 @@
         "imageAlt": "Personal finance dashboard showing expense charts"
     },
     {
-        "name": "SupportPilot",
+        "name": "TasteHub",
         "category": "Web Development",
-        "description": "A Shopify app project exploring customer support, frequently asked questions and product recommendations.",
+        "description": "A modern restaurant website that allows customers to explore food menus, view dishes, browse categories, and conveniently place online food orders.",
         "technologies": [
-            "Shopify",
-            "React",
-            "Prisma"
+            "html",
+            "CSS",
+            "JavaScript",
+            "c++"
         ],
         "featured": false,
         "image": "images/projects/Resturant Ordering Website.jpg",
         "url": "",
-        "imageAlt": "SupportPilot promotional banner showing its customer support theme"
+        "imageAlt": "Modern restaurant ordering website"
     }
 ]
